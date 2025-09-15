@@ -1,0 +1,1 @@
+This project builds an AI-driven crop yield prediction model using Random Forest, trained on synthetic yet realistic agricultural data. It validates soil and climate inputs while offering explainable insights to help farmers optimize productivity.
